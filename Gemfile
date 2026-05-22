@@ -63,4 +63,4 @@ end
 
 gem "streamio-ffmpeg", "~> 3.0"
 
-gem "image_processing", "~> 1.2"
+gem "image_processing", "~> 2.0"
